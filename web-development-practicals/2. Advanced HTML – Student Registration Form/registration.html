@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+
+  <!-- This front-end form demonstrates HTML form controls; it does not save data to a server. -->
+  <form action="#" method="get">
+    <p>
+      <label for="student-name">Full Name:</label><br>
+      <input type="text" id="student-name" name="student_name" required>
+    </p>
+
+    <p>
+      <label for="email">Email Address:</label><br>
+      <input type="email" id="email" name="email" required>
+    </p>
+
+    <p>
+      <label for="phone">Phone Number:</label><br>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required>
+    </p>
+
+    <p>
+      <label for="dob">Date of Birth:</label><br>
+      <input type="date" id="dob" name="date_of_birth" required>
+    </p>
+
+    <fieldset>
+      <legend>Gender:</legend>
+      <label><input type="radio" name="gender" value="female" required> Female</label>
+      <label><input type="radio" name="gender" value="male"> Male</label>
+      <label><input type="radio" name="gender" value="other"> Other</label>
+      <label><input type="radio" name="gender" value="prefer-not-to-say"> Prefer not to say</label>
+    </fieldset>
+
+    <p>
+      <label for="course">Select Course:</label><br>
+      <select id="course" name="course" required>
+        <option value="" selected disabled>Choose a course</option>
+        <option value="computer-science">Computer Science</option>
+        <option value="information-technology">Information Technology</option>
+        <option value="electronics">Electronics</option>
+        <option value="mechanical">Mechanical Engineering</option>
+        <option value="civil">Civil Engineering</option>
+      </select>
+    </p>
+
+    <button type="submit">Submit Registration</button>
+    <button type="reset">Clear Form</button>
+  </form>
+
+  <h2>Registered Students</h2>
+  <table border="1" cellpadding="8">
+    <thead>
+      <tr>
+        <th scope="col">Student Name</th>
+        <th scope="col">Roll Number</th>
+        <th scope="col">Course</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Aarav Sharma</td>
+        <td>101</td>
+        <td>Computer Science</td>
+      </tr>
+      <tr>
+        <td>Diya Verma</td>
+        <td>102</td>
+        <td>Information Technology</td>
+      </tr>
+      <tr>
+        <td>Rohan Patel</td>
+        <td>103</td>
+        <td>Electronics</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
